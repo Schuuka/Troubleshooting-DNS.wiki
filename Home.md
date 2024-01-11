@@ -5,6 +5,9 @@
 # Troubleshooting DNS
 
 ## Troubleshooting n°1:
+### Outils : 
+* Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.
+* Dig : Interroge un serveur DNS pour vérifier son bon fonctionnement en utilisant une URL spécifiée en paramètre.
 
 Tout d'abord j'essaye de ping "www.google.com" pour vérifier le fonctionnement du revolver:
 
@@ -20,7 +23,7 @@ J'essaye maintenant un dig en précisant l'ip du résolveur pour avoir une répo
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/a692aa66-f0f4-41ef-80fd-a56264a0a34c)
 
-Donc on voit que le problème se trouve dans le DHCP et que nous avons besoin de rajouter une option domain-name-servers 192.168.0.1 pour indiquer l'ip du résolveur par défaut.
+Donc on voit que le problème se trouve dans le DHCP et que j'ai besoin de rajouter une option domain-name-servers 192.168.0.1 pour indiquer l'ip du résolveur par défaut.
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/950a0fd6-dff2-487d-ad8e-0fb0ba8188d4)
 
@@ -29,6 +32,11 @@ Après avoir relancé le serveur DHCP on peut enfin ping "www.google.com" depuis
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/a90812f8-4dd7-4d18-ace3-a26ec8f81047)
 
 ## Troubleshooting n°2:
+### Outils : 
+* Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.
+* Dig : Interroge un serveur DNS pour vérifier son bon fonctionnement en utilisant une URL spécifiée en paramètre.
+* nslookup : Récupère l'IP d'un site à partir d'une URL et vice-versa, permettant de vérifier la résolution DNS pour trouver l'adresse IP associée à un nom de domaine.
+* find : Localise fichiers et répertoires dans un système de fichiers selon des critères comme le nom, la taille, et la date de modification, simplifiant la gestion des fichiers.
 
 Tout d'abord, j'essaye de faire un ping et on constate aucun soucis.
 
@@ -59,6 +67,10 @@ Et que la zone reverse fonctionne elle aussi en utilisant un nslookup :
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/b3479648-a40f-46d6-9576-1ab5d31dd9e0)
 
 ## Troubleshooting n°3:
+### Outils : 
+* Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.
+* nslookup : Récupère l'IP d'un site à partir d'une URL et vice-versa, permettant de vérifier la résolution DNS pour trouver l'adresse IP associée à un nom de domaine.
+* find : Localise fichiers et répertoires dans un système de fichiers selon des critères comme le nom, la taille, et la date de modification, simplifiant la gestion des fichiers.
 
 Pour commencer, le petit ping pour regarder si le résolveur fonctionne et l'on peut voir que la requête fonctionne.
 
@@ -87,3 +99,10 @@ Après rectification :
 Je peux maintenant constater que avec un ping la requête DNS fonctionne bien.
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/d2715383-41d7-4aaa-ad7e-ce0a50504063)
+
+
+
+#### Des notes pour essayer de valider les AAs:
+
+TCP assure une communication fiable et orientée connexion, garantissant la livraison des données dans l'ordre. À l'inverse, UDP est un protocole sans connexion privilégiant la vitesse, offrant une communication plus rapide mais moins fiable. Les différences se trouvent dans le contrôle de flux, la fiabilité et la gestion des erreurs, TCP favorisant la stabilité tandis qu'UDP privilégie la vitesse.
+C'est pour cela notamment qu'on utilise TCP dans les transferts de fichiers comme les mails ou les sites web, à l'inverse UDP excelle dans le streaming vidéo et les jeux vidéo.

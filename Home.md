@@ -31,6 +31,9 @@ Après avoir relancé le serveur DHCP on peut enfin ping "www.google.com" depuis
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/a90812f8-4dd7-4d18-ace3-a26ec8f81047)
 
+### Explication : 
+Wireshark est utilisé pour vérifier si le serveur DHCP transmet toutes les informations nécessaires lorsqu'un client demande une adresse IP, notamment l’IP du serveur DNS. Après avoir capturé les données avec Wireshark lors d'une nouvelle demande d'IP, il est constaté que le serveur DHCP ne transmet aucune information concernant le DNS.
+
 ## Troubleshooting n°2:
 ### Outils : 
 * Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.

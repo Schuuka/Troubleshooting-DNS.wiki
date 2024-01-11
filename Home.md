@@ -28,7 +28,7 @@ Après avoir relancé le serveur DHCP on peut enfin ping "www.google.com" depuis
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/a90812f8-4dd7-4d18-ace3-a26ec8f81047)
 
-## Troubleshoot n°2:
+## Troubleshooting n°2:
 
 Tout d'abord, j'essaye de faire un ping et on constate aucun soucis.
 
@@ -58,7 +58,7 @@ Et que la zone reverse fonctionne elle aussi en utilisant un nslookup :
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/b3479648-a40f-46d6-9576-1ab5d31dd9e0)
 
-## Troubleshoot n°3:
+## Troubleshooting n°3:
 
 Pour commencer, le petit ping pour regarder si le résolveur fonctionne et l'on peut voir que la requête fonctionne.
 

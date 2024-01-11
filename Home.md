@@ -8,7 +8,7 @@
 ### Outils : 
 * Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.
 * Dig : Interroge un serveur DNS pour vérifier son bon fonctionnement en utilisant une URL spécifiée en paramètre.
-
+### Opération :
 Tout d'abord j'essaye de ping "www.google.com" pour vérifier le fonctionnement du revolver:
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/0478f21e-cd9d-4226-b40c-d16e8d8fb4ab)
@@ -40,7 +40,7 @@ Wireshark est utilisé pour vérifier si le serveur DHCP transmet toutes les inf
 * Dig : Interroge un serveur DNS pour vérifier son bon fonctionnement en utilisant une URL spécifiée en paramètre.
 * nslookup : Récupère l'IP d'un site à partir d'une URL et vice-versa, permettant de vérifier la résolution DNS pour trouver l'adresse IP associée à un nom de domaine.
 * find : Localise fichiers et répertoires dans un système de fichiers selon des critères comme le nom, la taille, et la date de modification, simplifiant la gestion des fichiers.
-
+### Opération :
 Tout d'abord, j'essaye de faire un ping et on constate aucun soucis.
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/07ed8a0a-742c-4ce6-a953-e619b713954e)
@@ -74,7 +74,7 @@ Et que la zone reverse fonctionne elle aussi en utilisant un nslookup :
 * Ping : Vérifie la connectivité réseau en envoyant des paquets à une adresse IP ou URL pour évaluer la réponse de l'hôte distant.
 * nslookup : Récupère l'IP d'un site à partir d'une URL et vice-versa, permettant de vérifier la résolution DNS pour trouver l'adresse IP associée à un nom de domaine.
 * find : Localise fichiers et répertoires dans un système de fichiers selon des critères comme le nom, la taille, et la date de modification, simplifiant la gestion des fichiers.
-
+### Opération :
 Pour commencer, le petit ping pour regarder si le résolveur fonctionne et l'on peut voir que la requête fonctionne.
 
 ![image](https://github.com/Schuuka/Troubleshooting-DNS/assets/114157618/1eae91e0-37d3-4918-866e-b225f47ed3b3)

@@ -72,4 +72,13 @@ Le client a maintenant bien accès au site.
 
 
 
-#### oui
+#### Des notes pour essayer de valider les AAs:
+Alors HTTP est important dans la communication web, il utilise des requêtes pour transférer des données entre le client et le serveur.
+Les ressources web sont identifiées par des urls.
+la version sécurisée est https qui utilise le chiffrement ssl/tls.
+Les échanges HTTP suivent une structure où le client envoie une requête au serveur, qui répond ensuite avec une réponse.
+Quelques exemples de fonctionnalités avancées d'un serveur web:
+* Pouvoir réécrire les url pour les optimiser ou faciliter le référencement
+* Les gestions de sessions utilisateurs
+* La compression de données avant d'envoyer chez les clients
+* Protection DDoS
